@@ -1887,3 +1887,33 @@ Release tag e107d41 matches the exact tested main commit. [Hosted Verify](https:
 
 Git history and remote tracking record publication. No external stakeholder review or partner test is implied.
 ",Highest,transivium-p0
+29,Task,Verify project completion and deliver the user guide and final report,"Local planning key: TRN-29
+Planning status: Done
+Epic: TRN-104
+Depends on: TRN-28
+Requirements: See linked source contracts
+Estimate (proposed person-days): Unestimated
+
+
+# TRN-29 — Project completion, guide and report
+
+## Acceptance criteria
+
+- [x] Rerun the automated acceptance checks and live demo for the delivered local application.
+- [x] Provide a practical user guide with setup, worked exercises, saved work and troubleshooting.
+- [x] Provide a standalone project report with scope, architecture, exact correctness, reproducible evidence and outstanding external evaluations.
+- [x] Link the deliverables from the README and reconcile the project plan with the published release.
+
+## Executed evidence
+
+The completion rerun passed 171 backend tests, 17 component tests, 35 Chromium cases, nine repository script tests and the live HTTP demo. The guide walkthrough passed on the production build. See docs/TEST_EVIDENCE. TC-35, TC-39 and independent human review remain NOT RUN.
+
+## Links
+
+- memory/Issues/TRN-28
+- memory/Issues/Backlog
+- memory/Handoffs/TRN-29
+- memory/Sessions/2026-11-29-TRN-29
+- docs/USER_GUIDE
+- docs/FINAL_REPORT
+",Highest,transivium-p0

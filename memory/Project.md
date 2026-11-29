@@ -3,7 +3,7 @@ id: "project"
 type: "project"
 status: "active"
 created: "2026-11-24"
-updated: "2026-11-24"
+updated: "2026-11-29"
 confidence: "high"
 source: "repository-documentation-and-user-task"
 tags: ["transivium", "project"]
@@ -20,19 +20,17 @@ Transivium is a university finite automata/transducer studio. P0 covers all five
 
 ## Current state
 
-The repository began with specifications only. The MIT-licensed v1.0.0 source release contains all documented software features. Release verification and external evidence status are in [[memory/Handoffs/Release]]. The original proposed P0 estimate is 53 person-days, not an approved timeline.
+The repository began with specifications only. The MIT-licensed v1.0.0 source release contains all documented software features. TRN-29 reran automated acceptance on the release's application source and delivered the classroom [[docs/USER_GUIDE]] and [[docs/FINAL_REPORT]]. Release verification and external evidence status are in [[memory/Handoffs/Release]]. The original 53 person-days estimate remains a planning value.
 
 ## Durable decisions
 
 - [[memory/Decisions/Working-Agreement]] — memory first, pre-implementation handoff, main commits/pushes, no added contributor.
 - [[memory/Decisions/Formal-Conventions]] — exact formal language/output conventions.
-- [[memory/Decisions/Open-Decisions]] — stack, capacity, deadline, exchange agreement, license and release decisions remain open.
+- [[memory/Decisions/Open-Decisions]] — adopted implementation decisions and outstanding partner and human-review dependencies.
 
 ## Next actions
 
-1. Follow the active [[memory/Handoffs/Current]] and latest implementation progress below.
-2. Use the pinned scaffold and formal fixtures; do not invent stakeholder approval.
-3. Follow [[memory/Issues/Backlog]]; close conversions only after exact verification integration.
+The documented software backlog is complete. Use [[docs/RELEASE_VALIDATION]] if an independent simulator, five volunteers or a human reviewer becomes available. Follow [[memory/Handoffs/Current]] when selecting new work.
 
 ## Evidence and limitations
 
@@ -103,3 +101,5 @@ Documentation checks are separate from application tests. Full TC-01–39 workfl
 - [[memory/Issues/TRN-27]]: Focused security, dependency, correctness and interface reviews completed. Added local Host validation, a five-second upload deadline, bounded table rendering and XML-safe diagram labels.
 
 - [[memory/Issues/TRN-28]]: Transivium v1.0.0 is published on GitHub Releases under the MIT License. All documented P0, P1 and P2 software features are implemented and verified.
+
+- [[memory/Issues/TRN-29]]: Completion checks rerun, class walkthrough verified, guide and final report linked. TC-35, TC-39 and independent human review remain NOT RUN.

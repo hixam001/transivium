@@ -3,7 +3,7 @@ id: "doc-readme"
 type: "reference"
 status: "active"
 created: "2026-11-24"
-updated: "2026-11-24"
+updated: "2026-11-29"
 confidence: "high"
 source: "documentation-baseline-v0.1"
 tags: ["transivium", "documentation"]
@@ -52,9 +52,10 @@ See [Setup Guide](docs/SETUP_GUIDE.md). Install `backend/requirements.txt` in a 
 | [External validation](docs/RELEASE_VALIDATION.md) | Partner test and human review procedures |
 | [Application Flow](docs/APP_FLOW.md) | Navigation, screens, state and recovery |
 | [Setup Guide](docs/SETUP_GUIDE.md) | Verified local installation and configuration |
-| [User Guide](docs/USER_GUIDE.md) | Learner and instructor usage, demo |
+| [User Guide](docs/USER_GUIDE.md) | Local setup and classroom walkthroughs for building, exporting and comparing machines |
+| [Final Project Report](docs/FINAL_REPORT.md) | Delivered scope, architecture, worked examples and verified results |
 | [Maintainer Guide](docs/ADMIN_GUIDE.md) | Local operator responsibilities and troubleshooting |
-| [Changelog](CHANGELOG.md) | Documentation baseline and future release tracking |
+| [Changelog](CHANGELOG.md) | Released features and version history |
 | [Contributing](CONTRIBUTING.md) | Development and review workflow |
 
 ## Correctness promise and limitation

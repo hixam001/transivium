@@ -3,7 +3,7 @@ id: "docs-test_evidence"
 type: "reference"
 status: "active"
 created: "2026-11-24"
-updated: "2026-11-24"
+updated: "2026-11-29"
 confidence: "high"
 source: "implementation-and-executed-checks"
 tags: ["transivium", "reference"]
@@ -163,3 +163,12 @@ Hosted integration run [45357991995](https://github.com/hixam001/transivium/acti
 ## v1.0.0 verification
 
 TRN-16, TRN-18 and TRN-19 passed feature checks for portable machine files, history, browser projects, the practice library, undo/redo, layout presets and image downloads. The combined audit run passed 171 backend tests, 17 component tests, 35 Chromium cases and nine script tests. See [[docs/QUALITY_REVIEW]] for the verified improvements and [[docs/RELEASE_VALIDATION]] for TC-35, TC-39 and human review.
+
+## Completion rerun — TRN-29
+
+On 2026-11-29, Linux x86_64 with Python 3.14.10, Node 26.13.1, npm 12.2.3 and Chromium 159.0.8154.6 ran **171 backend tests, 17 component tests, 35 fresh Chromium cases and nine repository script tests**, all passing. Ruff lint and formatting, frontend lint and build, and generated contract checks passed. The known upstream TestClient and bundler warnings recurred.
+
+The live `python3 scripts/demo.py` rerun passed 12 simulations, seven certified conversions and three comparisons. A separate browser walkthrough on the production build created D01 from a blank draft, checked acceptance and rejection, inspected the downloaded verified regex JSON, compared languages and replayed the Mealy/Moore exercise. The application source matched remote tag `v1.0.0` (`e107d41`). The rerun used the installed toolchain and dependencies. TC-35, TC-39 and independent human review remain **NOT RUN**.
+
+- [[docs/FINAL_REPORT]]
+- [[memory/Sessions/2026-11-29-TRN-29]]

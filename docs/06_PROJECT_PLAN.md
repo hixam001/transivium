@@ -3,7 +3,7 @@ id: "doc-06-project-plan"
 type: "reference"
 status: "active"
 created: "2026-11-24"
-updated: "2026-11-24"
+updated: "2026-11-29"
 confidence: "high"
 source: "documentation-baseline-v0.1"
 tags: ["transivium", "documentation"]
@@ -11,7 +11,7 @@ tags: ["transivium", "documentation"]
 
 # Project Plan & Scope Statement — Transivium
 
-Version 0.1 | Proposed six-week plan; no fixed dates, staffing or budget approved
+Original six-week planning baseline with release status below. Staffing, dates and budget were proposals.
 
 ## 1. Scope baseline
 Deliver a browser-based local educational studio supporting all FR-01–18. Core deliverables: model/editor, simulation engine, seven conversion/minimization operations, exact equivalence and shortest witness, verified DFA-to-regex export, tests, documentation, reproducible live demo. P1 FR-19–20 may follow only after P0 gate. Exclusions in PRD apply. Other team's implementation is outside scope; only an agreed exchange format and reference fixtures are our responsibility.
@@ -51,7 +51,7 @@ P0 effort estimate: 53 person-days (sum of all except TRN-16; revise after team 
 | W5 | TRN-12,14–15 | All P0 paths integrated and error states addressed |
 | W6 | TRN-17, optional TRN-16 only if spare capacity | Acceptance gates passed, demo and docs reproducible |
 
-MVP = all P0 functionality at end W5 target. V1.0 = tested and documented release at end W6 target, not an already released version. Actual deadline [DECIDE].
+The original milestone targets were full P0 functionality by the end of W5 and a tested and documented v1.0 release by the end of W6.
 
 ## 4. Responsibilities and dependencies
 Proposed responsibility areas (assign actual names in kickoff): product/theory lead (formal requirements and external syntax), engine developer(s), UI developer(s), QA/integration/documentation lead. A contributor may hold multiple roles. Peer review algorithm changes; no one approves their own critical correctness claim without reproducible test evidence. Other team not a staffing dependency; instructor/course rules and access to demo machine are external dependencies.
@@ -81,6 +81,11 @@ See [[memory/Issues/Backlog]] for full Jira-style issue notes, requirement/test 
 - [[memory/Home]]
 - [[memory/References/Documentation-Review]]
 
-## Executed local P0 gate — 2026-11-24
+## Delivery status — 2026-11-29
 
-TRN-01–15, TRN-17 and cross-cutting TRN-20–26 are complete for the internal local release candidate; [[docs/TEST_EVIDENCE]] contains case statuses and hosted verification. All P0 functionality is implemented and NFR targets evaluated. Partner exchange and volunteer study remain NOT RUN with limitations recorded; independent human review remains pending. No v1.0 tag/public deployment is declared. TRN-16, TRN-18 and TRN-19 subsequently completed the P1 and P2 software scope. TRN-27 records the final review and TRN-28 prepares v1.0.0. Original estimates above remain planning history, not actual effort or team approval.
+The internal P0 gate verified FR-01–18 and evaluated all seven NFRs. TRN-16, TRN-18 and TRN-19 completed P1 and P2. TRN-27 closed the quality review and TRN-28 published v1.0.0 as an MIT-licensed source release for local use. TRN-29 reran automated acceptance and consolidated the guide and report. The estimates above remain the original planning values. [Final Project Report](FINAL_REPORT.md) · [Executed Test Evidence](TEST_EVIDENCE.md)
+
+TC-35 partner exchange, TC-39 learner study and independent human review remain NOT RUN. [External validation procedures](RELEASE_VALIDATION.md)
+
+- [[memory/Issues/TRN-29]]
+- [[docs/FINAL_REPORT]]

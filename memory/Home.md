@@ -3,7 +3,7 @@ id: "home"
 type: "project"
 status: "active"
 created: "2026-11-24"
-updated: "2026-11-24"
+updated: "2026-11-29"
 confidence: "high"
 source: "repository-documentation-and-user-task"
 tags: ["transivium", "project"]
@@ -30,6 +30,8 @@ For a portable deterministic graph export, run `python3 scripts/memory.py refres
 ## Index
 
 - [[README]]
+- [[docs/USER_GUIDE]]
+- [[docs/FINAL_REPORT]]
 - [[memory/Requirements/Index]]
 - [[memory/Issues/Backlog]]
 - [[memory/Decisions/Formal-Conventions]]
