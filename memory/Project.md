@@ -105,3 +105,5 @@ Documentation checks are separate from application tests. Full TC-01–39 workfl
 - [[memory/Issues/TRN-29]]: Completion checks rerun, class walkthrough verified, guide and final report linked. TC-35, TC-39 and independent human review remain NOT RUN.
 
 - [[memory/Issues/TRN-30]]: Added first-run and restart instructions to [[README]]. The Linux source installation, API and proxy health checks and first Chromium simulation passed.
+
+- [[memory/Issues/TRN-31]]: Setup now calls the virtual environment's Python directly. A fresh Fish launch passed both health checks and the browser simulation.

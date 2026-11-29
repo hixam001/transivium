@@ -38,14 +38,13 @@ The first install pulls dependencies from package registries. The application it
 
 ### 2. Start the backend in terminal 1
 
-On Linux or macOS using Bash or Zsh, create and activate a virtual environment, install the pinned Python dependencies, then start the API.
+On Linux or macOS, create a virtual environment and use its Python executable to install dependencies and start the API. These commands work in Fish, Bash and Zsh.
 
 ```bash
 cd backend
 python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
 On Windows PowerShell, use the virtual environment's Python executable directly.
@@ -93,7 +92,8 @@ Rerun the installation commands when the dependency files change.
 | Symptom | What to check |
 |---|---|
 | `python3`, `py`, `node` or `npm` is unavailable | Install the corresponding runtime and reopen the terminal. Check the versions before continuing. |
-| `No module named uvicorn` or `Could not import module "app.main"` | Run from `backend/` using the virtual environment's Python. Check that `python -m pip install -r requirements.txt` succeeded. |
+| Fish reports `'case' builtin not inside of switch block`, or pip reports `externally-managed-environment` | From `backend/`, run the install and launch commands in step 2 with `.venv/bin/python`. If that executable is missing, create the environment from `backend/` first. |
+| `No module named uvicorn` or `Could not import module "app.main"` | Run the pinned install and launch commands from `backend/` with the virtual environment's Python. |
 | `npm ci` cannot find `package.json` or the lockfile | Run it from `frontend/` in the complete checkout or extracted source archive. |
 | Port `8000` or `5173` is already in use | Stop the process using that port, then retry. Vite's API proxy expects port `8000`. |
 | The page opens, but validation or simulation cannot connect | Check the API health URL and the backend terminal. Keep the backend running while using the frontend at `127.0.0.1:5173`. |

@@ -11,7 +11,7 @@ tags: ["transivium", "reference"]
 
 # Current handoff
 
-[[memory/Handoffs/TRN-30]] records the verified README launch instructions. [[memory/Handoffs/TRN-29]] records project completion and [[memory/Handoffs/Release]] records v1.0.0 publication. [[docs/RELEASE_VALIDATION]] contains the outstanding external procedures.
+[[memory/Handoffs/TRN-31]] records the verified Fish startup correction. [[memory/Handoffs/TRN-29]] records project completion and [[memory/Handoffs/Release]] records v1.0.0 publication. [[docs/RELEASE_VALIDATION]] contains the outstanding external procedures.
 
 - [[memory/Home]]
 - [[memory/Project]]

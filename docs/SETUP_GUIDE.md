@@ -22,15 +22,16 @@ Version 1.0.0 | Release evidence is tracked in [[docs/TEST_EVIDENCE]]. Tested on
 Repository remote: `git@github.com:hixam001/transivium.git`. Clone the repository at `v1.0.0` or extract the source archive from GitHub Releases, then enter its root.
 
 ## 3. Backend
-From repository root:
+From the repository root on Linux or macOS, run the following commands. Calling the virtual environment's Python directly works in Fish, Bash and Zsh.
+
 ```bash
 cd backend
 python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
-For fish use `source .venv/bin/activate.fish`; for Windows PowerShell use `py -m venv .venv` then `.venv\Scripts\Activate.ps1` (follow local execution policy). Use `python -m pip` to ensure correct environment. Development reload is not a production deployment setting.
+
+To reload after code changes during development, append `--reload` to the Uvicorn command. For Windows, use the [PowerShell commands in the README](../README.md#2-start-the-backend-in-terminal-1).
 
 Verify `http://127.0.0.1:8000/api/v1/health` returns `{"status":"ok","apiVersion":"v1"}`. FastAPI interactive docs are available for local development at `/docs`.
 
@@ -44,12 +45,13 @@ npm run dev -- --host 127.0.0.1 --port 5173 --strictPort
 `npm ci` installs the committed lockfile. Visit `http://127.0.0.1:5173`. The frontend uses `/api/v1` via Vite proxy to port 8000. No frontend secret variables. The API base path is `/api/v1`; optional `TRANSIVIUM_ALLOWED_ORIGIN=http://127.0.0.1:5173` for backend direct-origin access. The origin setting is read from the backend process environment. Local same-origin proxy preferred; do not use permissive CORS wildcard for public deployment.
 
 ## 5. Run checks
-Backend from `backend/` after activation: `python -m pytest`. Frontend from `frontend/`: `npm run lint`, `npm run test`, `npm run build`.  Browser tests: from frontend run `npx playwright install chromium --no-shell`, then `npm run test:e2e`. Tests use channel chromium and start local services automatically unless existing services are running. Browser dependencies may need the OS packages listed by Playwright. Test reports must include environment, dependency versions and commit. The complete automated acceptance suite, lint and build have run locally and in hosted CI. Detailed evidence and current counts are in [[docs/TEST_EVIDENCE]]. Use `CI=1 npm run test:e2e` to require fresh services; stop existing instances first. In this coding sandbox, threaded TestClient requires the elevated execution path; normal local execution passes.
+Run `.venv/bin/python -m pytest` from `backend/`, or `.\.venv\Scripts\python.exe -m pytest` in PowerShell. Frontend from `frontend/`: `npm run lint`, `npm run test`, `npm run build`.  Browser tests: from frontend run `npx playwright install chromium --no-shell`, then `npm run test:e2e`. Tests use channel chromium and start local services automatically unless existing services are running. Browser dependencies may need the OS packages listed by Playwright. Test reports must include environment, dependency versions and commit. The complete automated acceptance suite, lint and build have run locally and in hosted CI. Detailed evidence and current counts are in [[docs/TEST_EVIDENCE]]. Use `CI=1 npm run test:e2e` to require fresh services; stop existing instances first. In this coding sandbox, threaded TestClient requires the elevated execution path; normal local execution passes.
 
 ## 6. Troubleshooting
 | Symptom | Check / recovery |
 |---|---|
-| Python or pip unavailable | Verify `python --version`; activate correct venv; use `python -m pip` |
+| Python or pip unavailable | Verify `python3 --version` on Linux or macOS, or `py -3.14 --version` in PowerShell. Create `.venv` under `backend/` and use its Python to run pip. |
+| pip reports `externally-managed-environment` | Run the install command with the virtual environment's Python as shown above. |
 | npm ci fails | Check Node compatibility, committed lockfile; do not remove lockfile to hide mismatch |
 | Port already in use | Stop conflicting process or deliberately configure both proxy/API ports consistently |
 | UI cannot reach API | Check health route and API terminal; verify proxy URL and CORS if direct |

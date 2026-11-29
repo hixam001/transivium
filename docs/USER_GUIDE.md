@@ -15,16 +15,15 @@ tags: ["transivium", "documentation"]
 
 ## 1. Start the studio
 
-Get the [v1.0.0 source release](https://github.com/hixam001/transivium/releases/tag/v1.0.0) or use an existing checkout. The verified toolchain uses Python 3.14.10 and Node 26.13.1. The following commands assume Bash and start from the repository root. For PowerShell or other setup details, see the [Setup Guide](SETUP_GUIDE.md).
+Get the [v1.0.0 source release](https://github.com/hixam001/transivium/releases/tag/v1.0.0) or use an existing checkout. The verified toolchain uses Python 3.14.10 and Node 26.13.1. Run the following commands from the repository root on Linux or macOS. For Windows, see the [PowerShell commands in the README](../README.md#2-start-the-backend-in-terminal-1).
 
 In the first terminal, install and start the API.
 
 ```bash
 cd backend
 python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
 In a second terminal, install and start the browser interface.

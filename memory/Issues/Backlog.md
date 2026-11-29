@@ -47,6 +47,7 @@ These are **local planning IDs**, not issues created in a connected Jira project
 | [[memory/Issues/TRN-28\|TRN-28: Publish Transivium v1.0.0]] | Task | P0 | To Do | Unestimated |
 | [[memory/Issues/TRN-29\|TRN-29: Verify completion and deliver the guide and report]] | Task | P0 | To Do | Unestimated |
 | [[memory/Issues/TRN-30\|TRN-30: Document first launch and restart in the README]] | Task | P0 | To Do | Unestimated |
+| [[memory/Issues/TRN-31\|TRN-31: Make backend launch instructions work in Fish]] | Task | P0 | To Do | Unestimated |
 
 ## Epics
 
