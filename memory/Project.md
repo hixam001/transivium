@@ -103,3 +103,5 @@ Documentation checks are separate from application tests. Full TC-01–39 workfl
 - [[memory/Issues/TRN-28]]: Transivium v1.0.0 is published on GitHub Releases under the MIT License. All documented P0, P1 and P2 software features are implemented and verified.
 
 - [[memory/Issues/TRN-29]]: Completion checks rerun, class walkthrough verified, guide and final report linked. TC-35, TC-39 and independent human review remain NOT RUN.
+
+- [[memory/Issues/TRN-30]]: Added first-run and restart instructions to [[README]]. The Linux source installation, API and proxy health checks and first Chromium simulation passed.

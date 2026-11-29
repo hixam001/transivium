@@ -18,6 +18,88 @@ Construct. Convert. Simulate. Verify.
 
 Transivium is an interactive Theory of Automata university project for constructing, simulating and converting DFA, NFA, ε-NFA, Mealy and Moore machines. Its signature feature is DFA-to-regular-expression export with exact language-equivalence verification and an exchange format for an independent simulator.
 
+## Launch locally
+
+Transivium runs as two local processes. The Python API listens on `127.0.0.1:8000`. The Vite frontend listens on `127.0.0.1:5173` and sends API requests to port `8000`. Keep both terminals open while you use the app.
+
+### 1. Open the project and check prerequisites
+
+Open your checkout in VS Code or extract the source archive linked above. Open two terminals in the project root, the folder containing `README.md`, `backend/` and `frontend/`.
+
+Use Python **3.14.10** with `pip` and `venv`, Node.js **26.13.1** with npm **12.2.3**, and a browser. These are the tested toolchain versions. Confirm them with the following commands. On Windows, use `py -3.14 --version` in place of `python3 --version`.
+
+```bash
+python3 --version
+node --version
+npm --version
+```
+
+The first install pulls dependencies from package registries. The application itself runs locally and needs no account, API key or database.
+
+### 2. Start the backend in terminal 1
+
+On Linux or macOS using Bash or Zsh, create and activate a virtual environment, install the pinned Python dependencies, then start the API.
+
+```bash
+cd backend
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+On Windows PowerShell, use the virtual environment's Python executable directly.
+
+```powershell
+cd backend
+py -3.14 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+When Uvicorn reports that it is running, open the [API health check](http://127.0.0.1:8000/api/v1/health). It should return `{"status":"ok","apiVersion":"v1"}`.
+
+### 3. Start the frontend in terminal 2
+
+From the project root in the second terminal, install the frontend dependencies from the lockfile and launch Vite.
+
+```bash
+cd frontend
+npm ci
+npm run dev
+```
+
+These commands also work in PowerShell. If PowerShell blocks `npm.ps1`, run `npm.cmd ci` and `npm.cmd run dev`.
+
+### 4. Open and try the app
+
+1. Open [Transivium in your browser](http://127.0.0.1:5173). The workspace opens with the **Ends in 01** example.
+2. Click **Validate machine** and wait for **All formal checks passed.**
+3. Under **Simulate input**, enter `101` and click **Run input**. Advance to step 3 to see **Accepted**.
+
+For more examples, see the [User Guide](docs/USER_GUIDE.md).
+
+### 5. Stop and restart
+
+Press `Ctrl+C` in each terminal to stop the servers. Restart with the installed dependencies.
+
+- In `backend/` on Linux or macOS, run `.venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000`. In PowerShell, rerun the last line of the Windows block above.
+- In `frontend/`, run `npm run dev` again.
+
+Rerun the installation commands when the dependency files change.
+
+### Troubleshooting
+
+| Symptom | What to check |
+|---|---|
+| `python3`, `py`, `node` or `npm` is unavailable | Install the corresponding runtime and reopen the terminal. Check the versions before continuing. |
+| `No module named uvicorn` or `Could not import module "app.main"` | Run from `backend/` using the virtual environment's Python. Check that `python -m pip install -r requirements.txt` succeeded. |
+| `npm ci` cannot find `package.json` or the lockfile | Run it from `frontend/` in the complete checkout or extracted source archive. |
+| Port `8000` or `5173` is already in use | Stop the process using that port, then retry. Vite's API proxy expects port `8000`. |
+| The page opens, but validation or simulation cannot connect | Check the API health URL and the backend terminal. Keep the backend running while using the frontend at `127.0.0.1:5173`. |
+
+For development checks, browser tests and additional configuration, see the [Setup Guide](docs/SETUP_GUIDE.md).
+
 ## Project memory and implementation backlog
 Open this repository folder as an Obsidian vault and start at [[memory/Home]]. See [[memory/Issues/Backlog]] for Jira-style stories and CSV import guidance, [[memory/Requirements/Index]] for requirement traceability, and [[memory/Handoffs/Current]] for the next task. Follow [AGENTS.md](AGENTS.md) for the memory-first workflow. Validate with `python3 scripts/memory.py refresh` then `python3 scripts/memory.py check`.
 
@@ -33,9 +115,6 @@ Open this repository folder as an Obsidian vault and start at [[memory/Home]]. S
 
 ## Implementation stack
 React + TypeScript + Vite + React Flow; Python + FastAPI + Pydantic; pytest and frontend test tooling. Local stateless backend, no accounts or database. Dependencies are pinned in requirements.txt and package-lock.json; tested runtimes are Python 3.14.10 and Node 26.13.1. See the setup guide for checks and browser installation.
-
-## Quick start
-See [Setup Guide](docs/SETUP_GUIDE.md). Install `backend/requirements.txt` in a virtual environment and run `python -m uvicorn app.main:app --host 127.0.0.1 --port 8000` from `backend/`. In a second terminal run `npm ci` and `npm run dev` from `frontend/`. Open http://127.0.0.1:5173. Tests: backend `python -m pytest`; frontend `npm run lint`, `npm test`, `npm run build`.
 
 ## Documentation index
 | Document | Purpose |

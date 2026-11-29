@@ -11,7 +11,7 @@ tags: ["transivium", "reference"]
 
 # Current handoff
 
-The v1.0.0 software scope is complete. [[memory/Handoffs/TRN-29]] records the completion rerun and delivery of [[docs/USER_GUIDE]] and [[docs/FINAL_REPORT]]. [[memory/Handoffs/Release]] records publication. [[docs/RELEASE_VALIDATION]] contains the outstanding external procedures.
+[[memory/Handoffs/TRN-30]] records the verified README launch instructions. [[memory/Handoffs/TRN-29]] records project completion and [[memory/Handoffs/Release]] records v1.0.0 publication. [[docs/RELEASE_VALIDATION]] contains the outstanding external procedures.
 
 - [[memory/Home]]
 - [[memory/Project]]

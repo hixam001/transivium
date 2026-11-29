@@ -1917,3 +1917,31 @@ The completion rerun passed 171 backend tests, 17 component tests, 35 Chromium c
 - docs/USER_GUIDE
 - docs/FINAL_REPORT
 ",Highest,transivium-p0
+30,Task,Document first launch and restart in the README,"Local planning key: TRN-30
+Planning status: Done
+Epic: TRN-104
+Depends on: TRN-29
+Requirements: See linked source contracts
+Estimate (proposed person-days): Unestimated
+
+
+# TRN-30 — README launch instructions
+
+## Acceptance criteria
+
+- [x] Explain prerequisites, dependency installation and two-terminal launch directly in the README.
+- [x] Include the backend health response, frontend URL, a first simulation, restart, and troubleshooting.
+- [x] Verify the Linux launch against the live workspace and record platform coverage.
+
+## Executed evidence
+
+Fresh Linux source installation passed. Direct and proxied health checks matched the README. Chromium completed the documented `101` run with an acceptance result. Windows and macOS launch checks were NOT RUN.
+
+## Links
+
+- README
+- memory/Issues/TRN-02
+- memory/Issues/TRN-29
+- memory/Handoffs/TRN-30
+- memory/Sessions/2026-11-29-TRN-30
+",Highest,transivium-p0
