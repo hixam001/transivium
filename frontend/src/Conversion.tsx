@@ -140,6 +140,17 @@ export default function Conversion({
   if (!available.length) return null;
   const artifact = result?.regexArtifact;
   const target = result?.machine ?? artifact?.canonicalDfa;
+  const singleStateDfa =
+    machine.kind === "dfa" &&
+    target?.kind === "dfa" &&
+    target.states.length === 1
+      ? target
+      : null;
+  const languageSummary = singleStateDfa
+    ? singleStateDfa.finalStates?.length
+      ? "Every reachable state is accepting. The source accepts every string over the declared alphabet, including ε."
+      : "No accepting state is reachable from the start. The source rejects every string."
+    : null;
   return (
     <section className="panel conversion">
       <div className="panel-heading">
@@ -193,11 +204,12 @@ export default function Conversion({
                 Exactly verified
               </span>
               <p>
-                {artifact
-                  ? "Independently reconstructed from the emitted expression and checked by exact language comparison."
-                  : result.verification.mode === "normalized_output"
-                    ? "Post-input output streams are exactly equal. The initial Moore output is excluded."
-                    : "The source and result have exactly the same language."}
+                {languageSummary ??
+                  (artifact
+                    ? "Independently reconstructed from the emitted expression and checked by exact language comparison."
+                    : result.verification.mode === "normalized_output"
+                      ? "Post-input output streams are exactly equal. The initial Moore output is excluded."
+                      : "The source and result have exactly the same language.")}
               </p>
             </div>
             {artifact && (
@@ -246,7 +258,10 @@ export default function Conversion({
               <>
                 <div className="result-pair">
                   <div>
-                    <h3>Source · {machine.states.length} states</h3>
+                    <h3>
+                      Source · {machine.states.length}{" "}
+                      {machine.states.length === 1 ? "state" : "states"}
+                    </h3>
                     <Graph
                       machine={machine}
                       label="Source machine graph"
@@ -258,7 +273,8 @@ export default function Conversion({
                   <div>
                     <h3>
                       {artifact ? "Canonical minimal DFA" : "Result"} ·{" "}
-                      {target.states.length} states
+                      {target.states.length}{" "}
+                      {target.states.length === 1 ? "state" : "states"}
                     </h3>
                     <Graph
                       machine={target}

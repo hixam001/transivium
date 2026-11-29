@@ -172,3 +172,14 @@ The live `python3 scripts/demo.py` rerun passed 12 simulations, seven certified 
 
 - [[docs/FINAL_REPORT]]
 - [[memory/Sessions/2026-11-29-TRN-29]]
+
+## DFA conversion investigation and full rerun — TRN-32
+
+The reported three-state DFA had no accepting states. In live Chromium, minimization returned one rejecting state and regex export returned `∅`. For the intended suffix `01`, marking `q2` accepting and directing its `0` transition to `q1` restored the D01 language. Marking `q2` alone accepted the witness `010`. The corrected model minimized to three states and its export was exactly equivalent to `(0|1)*01`. The alternate interpretation, a binary string ending in either `0` or `1`, minimized to two states with expression `(0|1)(0|1)*`.
+
+An independent product traversal checked language preservation and pairwise distinguishability of the minimized states for all 5,898 complete binary DFAs with up to three labeled states and fixed start state. Independent Python full matches compared the emitted regex with direct DFA simulation on all 127 binary words through length six, for 749,046 matches checked. Those bounded regex comparisons supplement the application's exact reconstruction and verification.
+
+The rerun passed **171 backend tests, 17 component tests, 36 Chromium cases and nine script tests**. Ruff, generated contracts, frontend lint and build passed. The HTTP demo passed 12 simulations, seven conversions and three comparisons. The new browser regression builds the reported draft shape from scratch, then checks empty, suffix and universal results. The submitted and corrected imports were verified at 1440 and 390 px. Separate loopback ports isolated the full browser suite from the active workspace. TC-35, TC-39 and independent human review remain **NOT RUN**.
+
+- [[memory/Issues/TRN-32]]
+- [[memory/Sessions/2026-11-29-TRN-32]]

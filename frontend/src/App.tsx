@@ -772,6 +772,13 @@ export default function App() {
                   ) : (
                     <p>Validate this revision before running an operation.</p>
                   )}
+                  {isAcceptor(machine) && !machine.finalStates?.length && (
+                    <p>
+                      No accepting states are marked. If the machine should
+                      accept input, select a state and check{" "}
+                      <strong>Accepting state</strong>.
+                    </p>
+                  )}
                   {error && (
                     <p role="alert" className="error">
                       {error}

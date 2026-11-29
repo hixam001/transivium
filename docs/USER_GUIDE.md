@@ -108,6 +108,7 @@ For an independent exchange, import the expression and full alphabet in the othe
 |---|---|
 | The workspace or health route fails to load | Check the corresponding terminal for startup errors. Use `127.0.0.1:5173` for the workspace and `127.0.0.1:8000` for the API. |
 | Run or Convert is disabled | Select **Validate machine**. Fix the reported alphabet, start, transition or output issues and validate again. |
+| Minimization returns one rejecting state or regex export shows `∅` | The current DFA has no accepting state reachable from its start. Check **Accepting state** for the intended final states, then test an input that should accept and one that should reject before converting again. |
 | An input symbol is rejected by validation | Check that each character belongs to the declared alphabet. Use the dedicated empty-input button for ε. |
 | A conversion reports a limit or deadline | Reduce the machine or minimize the source DFA before exporting a regex. Retry and wait for **Exactly verified** before exporting. |
 | You need to report a failure | Include the version, operation, minimal machine and input, expected and actual result, and the request ID if shown. |

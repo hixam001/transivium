@@ -107,3 +107,5 @@ Documentation checks are separate from application tests. Full TC-01–39 workfl
 - [[memory/Issues/TRN-30]]: Added first-run and restart instructions to [[README]]. The Linux source installation, API and proxy health checks and first Chromium simulation passed.
 
 - [[memory/Issues/TRN-31]]: Setup now calls the virtual environment's Python directly. A fresh Fish launch passed both health checks and the browser simulation.
+
+- [[memory/Issues/TRN-32]]: Resolved the reported suffix DFA mismatch by correcting its accepting state and one transition. Added actionable editor and conversion explanations for empty and universal languages. The full automated suite, live demo and independent small-DFA checks passed.

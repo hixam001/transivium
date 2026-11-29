@@ -1972,3 +1972,31 @@ Fish 4.9.3 installed both sets of pinned dependencies from a fresh Linux source 
 - memory/Handoffs/TRN-31
 - memory/Sessions/2026-11-29-TRN-31
 ",Highest,transivium-p0
+32,Task,Validate the reported DFA conversions and explain one-state results,"Local planning key: TRN-32
+Planning status: Done
+Epic: TRN-104
+Depends on: TRN-29
+Requirements: See linked source contracts
+Estimate (proposed person-days): Unestimated
+
+
+# TRN-32 — Reported DFA conversion and full verification
+
+## Acceptance criteria
+
+- [x] Reproduce minimization and regular-expression export for the submitted model and a corrected suffix `01` model.
+- [x] Explain the lack of accepting states in the editor and the language of a one-state DFA result without blocking valid conversions.
+- [x] Cover the reported editing path in Chromium and rerun the full automated suite, generated contracts and HTTP demo.
+
+## Executed evidence
+
+The original model described the empty language. The corrected suffix DFA minimized to three states and matched the textbook expression exactly. The full automated suite, demo and 5,898-case small DFA audit passed. See docs/TEST_EVIDENCE.
+
+## Links
+
+- memory/Issues/TRN-08
+- memory/Issues/TRN-11
+- memory/Issues/TRN-29
+- memory/Handoffs/TRN-32
+- memory/Sessions/2026-11-29-TRN-32
+",Highest,transivium-p0
