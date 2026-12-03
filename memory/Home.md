@@ -3,7 +3,7 @@ id: "home"
 type: "project"
 status: "active"
 created: "2026-11-24"
-updated: "2026-11-29"
+updated: "2026-12-03"
 confidence: "high"
 source: "repository-documentation-and-user-task"
 tags: ["transivium", "project"]

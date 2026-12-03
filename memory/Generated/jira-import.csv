@@ -150,6 +150,7 @@ Quality and release. Completion requires evidence from every in-scope child issu
 
 - memory/Issues/TRN-27
 - memory/Issues/TRN-28
+- memory/Issues/TRN-33
 
 ## Gate evidence
 
@@ -1999,4 +2000,31 @@ The original model described the empty language. The corrected suffix DFA minimi
 - memory/Issues/TRN-29
 - memory/Handoffs/TRN-32
 - memory/Sessions/2026-11-29-TRN-32
+",Highest,transivium-p0
+33,Task,Ignore local tooling/workflow files and improve the README,"Local planning key: TRN-33
+Planning status: Done
+Epic: TRN-104
+Depends on: TRN-32
+Requirements: See linked source contracts
+Estimate (proposed person-days): Unestimated
+
+
+# TRN-33 — Gitignore cleanup and README improvement
+
+## Acceptance criteria
+
+- [x] `.gitignore` ignores `.github/workflows/`, `.obsidian/`, `.node-version`, `.python-version`, `AGENTS.md` and `CONTRIBUTING.md`, and those tracked paths are untracked from Git while remaining locally on disk.
+- [x] `README.md` is reorganized and improved with accurate capabilities, launch instructions, API and repository overview, verification commands and documentation index, without referencing ignored files.
+- [x] Memory checks and repository script unit tests pass, and changes are committed and pushed to `main` without adding contributor attribution.
+
+## Executed evidence
+
+`.gitignore` updated and all 8 tracked files under `.github/workflows/`, `.obsidian/`, `.node-version`, `.python-version`, `AGENTS.md` and `CONTRIBUTING.md` untracked via `git rm --cached` (retained on disk). `README.md` rewritten and verified against actual codebase routes, scripts and guides. `python scripts/memory.py refresh`, `python scripts/memory.py check` and `python -m unittest discover -s scripts -p 'test_*.py' -v` passed. Backend and frontend runtime test suites were NOT RUN (`backend/.venv` and `frontend/node_modules` not installed).
+
+## Links
+
+- README
+- memory/Issues/TRN-32
+- memory/Handoffs/TRN-33
+- memory/Sessions/2026-12-03-TRN-33
 ",Highest,transivium-p0

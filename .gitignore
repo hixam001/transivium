@@ -8,6 +8,14 @@
 .impeccable/
 .aws/
 
+# Workflow, Obsidian vault config, runtime version pins and internal guides
+.github/workflows/
+.obsidian/
+.node-version
+.python-version
+AGENTS.md
+CONTRIBUTING.md
+
 # Secrets, dependencies and generated application output
 .env
 .env.*
@@ -25,11 +33,7 @@ coverage/
 frontend/test-results/
 frontend/playwright-report/
 
-# Obsidian user state; shared graph settings remain versioned
-.obsidian/workspace*.json
-.obsidian/cache/
-.obsidian/plugins/
-.obsidian/appearance.json
+# Local vault trash and raw inbox notes
 .trash/
 memory/Inbox/raw/
 memory/Inbox/Web Clips/raw/

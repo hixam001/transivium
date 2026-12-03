@@ -561,6 +561,15 @@
       ]
     },
     {
+      "id": "memory/Handoffs/TRN-33",
+      "type": "session",
+      "status": "complete",
+      "tags": [
+        "transivium",
+        "session"
+      ]
+    },
+    {
       "id": "memory/Home",
       "type": "project",
       "status": "active",
@@ -918,6 +927,15 @@
       "tags": [
         "transivium",
         "correctness"
+      ]
+    },
+    {
+      "id": "memory/Issues/TRN-33",
+      "type": "reference",
+      "status": "active",
+      "tags": [
+        "transivium",
+        "documentation"
       ]
     },
     {
@@ -1506,6 +1524,15 @@
       ]
     },
     {
+      "id": "memory/Sessions/2026-12-03-TRN-33",
+      "type": "session",
+      "status": "complete",
+      "tags": [
+        "transivium",
+        "session"
+      ]
+    },
+    {
       "id": "memory/Templates/Jira-Issue",
       "type": "reference",
       "status": "active",
@@ -1608,23 +1635,11 @@
     },
     {
       "source": "README",
-      "target": "memory/Handoffs/Current"
-    },
-    {
-      "source": "README",
       "target": "memory/Home"
     },
     {
       "source": "README",
-      "target": "memory/Issues/Backlog"
-    },
-    {
-      "source": "README",
       "target": "memory/References/Documentation-Review"
-    },
-    {
-      "source": "README",
-      "target": "memory/Requirements/Index"
     },
     {
       "source": "docs/00_PRD",
@@ -1992,6 +2007,10 @@
     },
     {
       "source": "memory/Handoffs/Current",
+      "target": "README"
+    },
+    {
+      "source": "memory/Handoffs/Current",
       "target": "docs/RELEASE_VALIDATION"
     },
     {
@@ -2001,6 +2020,10 @@
     {
       "source": "memory/Handoffs/Current",
       "target": "memory/Handoffs/TRN-32"
+    },
+    {
+      "source": "memory/Handoffs/Current",
+      "target": "memory/Handoffs/TRN-33"
     },
     {
       "source": "memory/Handoffs/Current",
@@ -3387,6 +3410,46 @@
       "target": "memory/Workflow"
     },
     {
+      "source": "memory/Handoffs/TRN-33",
+      "target": "README"
+    },
+    {
+      "source": "memory/Handoffs/TRN-33",
+      "target": "docs/SETUP_GUIDE"
+    },
+    {
+      "source": "memory/Handoffs/TRN-33",
+      "target": "docs/USER_GUIDE"
+    },
+    {
+      "source": "memory/Handoffs/TRN-33",
+      "target": "memory/Decisions/Working-Agreement"
+    },
+    {
+      "source": "memory/Handoffs/TRN-33",
+      "target": "memory/Handoffs/Current"
+    },
+    {
+      "source": "memory/Handoffs/TRN-33",
+      "target": "memory/Home"
+    },
+    {
+      "source": "memory/Handoffs/TRN-33",
+      "target": "memory/Issues/TRN-33"
+    },
+    {
+      "source": "memory/Handoffs/TRN-33",
+      "target": "memory/Project"
+    },
+    {
+      "source": "memory/Handoffs/TRN-33",
+      "target": "memory/Sessions/2026-12-03-TRN-33"
+    },
+    {
+      "source": "memory/Handoffs/TRN-33",
+      "target": "memory/Workflow"
+    },
+    {
       "source": "memory/Home",
       "target": "README"
     },
@@ -3609,6 +3672,10 @@
     {
       "source": "memory/Issues/Backlog",
       "target": "memory/Issues/TRN-32"
+    },
+    {
+      "source": "memory/Issues/Backlog",
+      "target": "memory/Issues/TRN-33"
     },
     {
       "source": "memory/Issues/Backlog",
@@ -4261,6 +4328,10 @@
     {
       "source": "memory/Issues/TRN-104",
       "target": "memory/Issues/TRN-28"
+    },
+    {
+      "source": "memory/Issues/TRN-104",
+      "target": "memory/Issues/TRN-33"
     },
     {
       "source": "memory/Issues/TRN-104",
@@ -5243,6 +5314,22 @@
       "target": "memory/Sessions/2026-11-29-TRN-32"
     },
     {
+      "source": "memory/Issues/TRN-33",
+      "target": "README"
+    },
+    {
+      "source": "memory/Issues/TRN-33",
+      "target": "memory/Handoffs/TRN-33"
+    },
+    {
+      "source": "memory/Issues/TRN-33",
+      "target": "memory/Issues/TRN-32"
+    },
+    {
+      "source": "memory/Issues/TRN-33",
+      "target": "memory/Sessions/2026-12-03-TRN-33"
+    },
+    {
       "source": "memory/Project",
       "target": "README"
     },
@@ -5421,6 +5508,10 @@
     {
       "source": "memory/Project",
       "target": "memory/Issues/TRN-32"
+    },
+    {
+      "source": "memory/Project",
+      "target": "memory/Issues/TRN-33"
     },
     {
       "source": "memory/Project",
@@ -7033,6 +7124,18 @@
     {
       "source": "memory/Sessions/2026-11-29-TRN-32",
       "target": "memory/Issues/TRN-32"
+    },
+    {
+      "source": "memory/Sessions/2026-12-03-TRN-33",
+      "target": "README"
+    },
+    {
+      "source": "memory/Sessions/2026-12-03-TRN-33",
+      "target": "memory/Handoffs/TRN-33"
+    },
+    {
+      "source": "memory/Sessions/2026-12-03-TRN-33",
+      "target": "memory/Issues/TRN-33"
     },
     {
       "source": "memory/Templates/Jira-Issue",
